@@ -6,21 +6,21 @@ title: vignettes
 # vignettes
 
 <details markdown="1">
-<summary> <strong> raking leaves </strong> </summary>
+<summary markdown="span"><strong> raking leaves </strong></summary>
 
 Today I raked the leaves on our terrace. Dad said, "There's no need, we have a leaf blower." "That okay," I said. "It's fun." Come next autumn, the leaves will fall again.
 
 </details>
 
 <details markdown="1">
-<summary> <strong> crow's feet </strong> </summary>
+<summary markdown="span"><strong> crow's feet </strong></summary>
 
 On the subway, I look at a woman looking at a man looking. He has crow's feet at the corner of his eyes. Footprints, gently pressed, betraying too much mirth. Wings flaring open, fluttering as he blinks. Crinkling and twinkling.
 
 </details>
 
 <details markdown="1">
-<summary> <strong> goldberg variations </strong> </summary>
+<summary markdown="span"><strong> goldberg variations </strong></summary>
 
 He wove sunlight with his playing. A world tucked away between the theme and its reprise.
 
