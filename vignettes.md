@@ -8,7 +8,7 @@ title: vignettes
 <details markdown="1">
 <summary markdown="span"><strong> raking leaves </strong></summary>
 
-Today I raked the leaves on our terrace. Dad said, "There's no need, we have a leaf blower." "That okay," I said. "It's fun." Come next autumn, the leaves will fall again.
+Today I raked the leaves on our terrace. Dad said, "There's no need, we have a leaf blower." "That's okay," I said. "It's fun." Come next autumn, the leaves will fall again.
 
 </details>
 
