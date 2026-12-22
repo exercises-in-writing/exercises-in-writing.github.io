@@ -15,6 +15,13 @@ Today I raked the leaves on our terrace. Dad said, "There's no need, we have a l
 <details markdown="1">
 <summary> <strong> crow's feet </strong> </summary>
 
-On the subway, I looked at a man looking around as he sat. He had crow's feet around his eyes. Footprints, gently pressed, that betray too much mirth. Wings flaring open at the corner of his eyes, that flutter as he blinks. Crinkling and twinkling.
+On the subway, I look at a woman looking at a man looking. He has crow's feet at the corner of his eyes. Footprints, gently pressed, betraying too much mirth. Wings flaring open, fluttering as he blinks. Crinkling and twinkling.
+
+</details>
+
+<details markdown="1">
+<summary> <strong> goldberg variations </strong> </summary>
+
+He wove sunlight with his playing. A world tucked away between the theme and its reprise.
 
 </details>

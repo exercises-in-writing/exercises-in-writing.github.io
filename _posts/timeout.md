@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Time-out
+title: time-out
 ---
 
-Here is some placeholder text.
+Sample text
